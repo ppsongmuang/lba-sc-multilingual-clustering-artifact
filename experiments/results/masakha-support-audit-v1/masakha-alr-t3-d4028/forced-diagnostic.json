@@ -1,0 +1,13 @@
+{
+  "status": "post-lock exploratory forced output",
+  "warning": "The locked deployment rule would abstain on this task.",
+  "anchor_count": 9,
+  "anchor_precision": 0.8888888888888888,
+  "attraction_coverage": 0.1527777777777778,
+  "repulsion_count": 135,
+  "repulsion_precision": 0.9481481481481482,
+  "repulsion_coverage": 0.7916666666666666,
+  "anchor_coverage": 0.8194444444444444,
+  "minimum_edge_count": 10,
+  "graph_sufficient": false
+}

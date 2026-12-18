@@ -1,0 +1,35 @@
+{
+  "source": "microsoft/xglue",
+  "transport_mirror": "SetFit/xglue_nc",
+  "configuration": "nc",
+  "split": "validation.<language>",
+  "rows": 300,
+  "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ru"
+  ],
+  "language_counts_per_topic": [
+    12,
+    8,
+    5,
+    3,
+    2
+  ],
+  "topics": [
+    "foodanddrink",
+    "sports",
+    "travel",
+    "finance",
+    "lifestyle",
+    "news",
+    "entertainment",
+    "health",
+    "video",
+    "autos"
+  ],
+  "exact_content_disjoint": true,
+  "text_sha256": "fb37c35bd1030348c299d304c04b320727c913823fc4092cae7badd40ce212ea"
+}

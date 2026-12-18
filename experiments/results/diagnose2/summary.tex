@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+method & v_measure_mean & v_measure_sd & ari_mean & language_nmi_mean & selected_k_median & k_error_mean & fragmentation_mean & stability_mean & runtime_mean_seconds \\
+\midrule
+centered_embedding_kmeans_silhouette & 0.175 & NaN & 0.102 & 0.005 & 2.000 & 5.000 & 2.000 & NaN & 3.555 \\
+centered_embedding_oracle_k & 0.463 & NaN & 0.323 & 0.015 & 7.000 & 0.000 & 4.571 & NaN & 0.246 \\
+embedding_kmeans_silhouette & 0.000 & NaN & -0.003 & 0.577 & 2.000 & 5.000 & 2.000 & NaN & 3.547 \\
+lba_sba & 0.114 & NaN & 0.019 & 0.007 & 2.000 & 5.000 & 1.571 & 0.711 & 7.313 \\
+same_anchor_component_kmeans & 0.186 & NaN & 0.106 & 0.008 & 2.000 & 5.000 & 2.000 & NaN & 3.764 \\
+tfidf_kmeans_silhouette & 0.002 & NaN & -0.010 & 0.912 & 4.000 & 3.000 & 4.000 & NaN & 2.938 \\
+\bottomrule
+\end{tabular}

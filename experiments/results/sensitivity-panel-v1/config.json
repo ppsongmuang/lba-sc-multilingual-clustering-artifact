@@ -1,0 +1,21 @@
+{
+  "status": "post-lock sensitivity; not confirmatory",
+  "seeds": [
+    0,
+    1
+  ],
+  "budget": 120,
+  "population": 20,
+  "task_ids": [
+    "confirmatory-t3-l2-balanced-d3027",
+    "confirmatory-t3-l8-longtail-d3028",
+    "confirmatory-t5-l4-balanced-d3027",
+    "confirmatory-t5-l8-longtail-d3028",
+    "confirmatory-t7-l2-longtail-d3027",
+    "confirmatory-t7-l8-longtail-d3028"
+  ],
+  "encoders": [
+    "intfloat/multilingual-e5-small",
+    "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  ]
+}

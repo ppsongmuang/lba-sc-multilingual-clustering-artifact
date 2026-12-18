@@ -1,0 +1,35 @@
+{
+  "rows": 560,
+  "languages": [
+    "tha_Thai",
+    "vie_Latn",
+    "ind_Latn",
+    "arb_Arab",
+    "swh_Latn",
+    "jpn_Jpan",
+    "tur_Latn",
+    "rus_Cyrl"
+  ],
+  "language_counts": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "topic_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "topics": 7,
+  "disjoint_source_ids": true,
+  "text_sha256": "f1f8dc7f74ae9060136367c58cbdcf6cb0622dcb93349dd9157bd0942c807c1f"
+}

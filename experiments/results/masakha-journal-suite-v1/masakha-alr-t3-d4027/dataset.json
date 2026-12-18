@@ -1,0 +1,17 @@
+{
+  "source": "mteb/masakhanews",
+  "split": "test",
+  "rows": 72,
+  "languages": [
+    "amh",
+    "lin",
+    "run"
+  ],
+  "topics": [
+    "politics",
+    "health",
+    "sports"
+  ],
+  "exact_content_disjoint": true,
+  "text_sha256": "208aeaffebc785388582b06d86cd2dc0a9869498a4b6fc538628d67e74f9263d"
+}

@@ -1,0 +1,3 @@
+task_id,method,seed,silhouette,runtime_seconds,v_measure,ari,language_nmi,selected_k,k_error,fragmentation,stability_ari
+confirmatory-t7-l2-longtail-d3028,agglomerative_cosine_silhouette,0,0.11869604140520096,1.3484754000091925,0.010892756673990957,0.0,0.005036278929182317,2,5,1.1428571428571428,
+confirmatory-t7-l2-longtail-d3028,hdbscan_internal_selection,0,-1.0,0.3996865999652073,0.0,0.0,0.0,1,6,1.0,

@@ -1,0 +1,17 @@
+{
+  "source": "mteb/masakhanews",
+  "split": "test",
+  "rows": 72,
+  "languages": [
+    "yor",
+    "tir",
+    "xho"
+  ],
+  "topics": [
+    "politics",
+    "entertainment",
+    "sports"
+  ],
+  "exact_content_disjoint": true,
+  "text_sha256": "0ecef1fc796488a5a0dca2238b1cda7eb261f1f7013b686612277e591539e2ef"
+}

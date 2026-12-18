@@ -1,0 +1,40 @@
+{
+  "protocol_id": "b3-b6-postlock-v1",
+  "locked_at_utc": "2026-12-18T19:20:00Z",
+  "status": "Committed before any B3-B6 comparative outcome was computed. All analyses are post-lock and labelled as such; the locked confirmatory results are unchanged.",
+  "suites": {
+    "primary": "results/sib-confirmatory-journal-v1 (36 tasks; outcomes already public, so B3-B6 on it are post-hoc comparisons)",
+    "prospective": "results/sib-replication-b1-v1 (36 tasks of protocol b1-heldout-replication-v1), run after B1 is complete; for B3 only",
+    "natural": "results/masakha-journal-suite-v1 (7 completed tasks) and results/xglue-prospective-v1 (8 tasks); for B3 only"
+  },
+  "inference": "Task medians over search seeds 0-4; median paired task difference with 10,000-draw task bootstrap, Wilcoxon signed-rank (Pratt), and for SIB suites the two-stage hierarchical bootstrap (18 cells, 20,000 draws, rng 20261029). V-measure is primary, absolute K error secondary.",
+  "B3_autok_baselines": {
+    "input": "language-centroid-residualized primary embedding (the input of the locked silhouette baseline); K in [k_min, k_max] of each task",
+    "methods": {
+      "calinski_harabasz_kmeans": "K-means (n_init 10, random_state seed) for every K; maximize CH",
+      "davies_bouldin_kmeans": "same path; minimize DB",
+      "gap_statistic_kmeans": "Tibshirani et al. gap with 10 PCA-aligned uniform references (K-means n_init 3); smallest K with Gap(K) >= Gap(K+1) - s(K+1)",
+      "xmeans_bic_kmeans": "Pelleg-Moore spherical-Gaussian BIC (X-means criterion) maximized over the same K-means path (global search over K, not incremental splitting)",
+      "dynmsc_kmedoids": "DynMSC (kmedoids package 0.5.5) on cosine dissimilarity, K range [k_min, k_max], random_state seed",
+      "umap_hdbscan_bertopic": "BERTopic defaults: UMAP(n_neighbors 15, n_components 5, min_dist 0, cosine, random_state seed) + HDBSCAN(min_cluster_size 10, euclidean, eom); noise label -1 counted as one cluster, noise fraction reported"
+    },
+    "comparison": "LBA-SC (locked runs.csv) minus each baseline"
+  },
+  "B4_residualization_and_language_ids": {
+    "leace": "Replace centroid residualization by LEACE (concept-erasure 0.2.4, LeaceEraser fitted on the primary embeddings with one-hot language as the concept), row-normalized; LBA-SC (locked search, locked graph) and silhouette K-means run on the erased embedding.",
+    "noisy_ids": "Flip 5%, 10%, 20% of language IDs uniformly to another language of the task (flip RNG = 1000*rate + search seed); both residualization and signed-graph mining use the noisy IDs; the locked support rule may abstain and abstentions are reported.",
+    "comparisons": "LEACE-LBA vs centroid-LBA; LEACE-silhouette vs centroid-silhouette; noisy-ID LBA vs clean LBA at each rate."
+  },
+  "B5_stability_and_graph": {
+    "subsample_stability": "Stability objective replaced by subsample stability: three 80% document subsamples (fixed per search seed); on each, two Lloyd iterations from the candidate centres; ARI between subsample labels and the full-data labels of the same documents.",
+    "single_encoder_graph": "Signed graph mined with the primary encoder used for both views (no cross-encoder agreement); all other settings locked.",
+    "comparisons": "each variant vs locked LBA-SC"
+  },
+  "B6_search_budget": {
+    "scouts_active": "LBA-SC with population 40 (18 scout evaluations per generation beyond the 22 recruits), evaluation budget 400.",
+    "lloyd_matched": "Count Lloyd iterations (4 per centre refinement; K-means initialisations counted as n_init x n_iter). The matched evolutionary search is run at its locked 400-evaluation budget and its Lloyd count L is recorded per task and seed; locked LBA-SC and scouts-active LBA-SC are then rerun with stopping at L Lloyd iterations.",
+    "comparisons": "each Bees variant vs matched evolution (V-measure, K error), and vs locked LBA-SC"
+  },
+  "stopping_rule": "If total CPU time becomes very large, stop after B2+B1+B3 and report; unfinished blocks are reported as not run.",
+  "deviations_log": "experiments/protocols/b3-b6-postlock-v1-deviations.jsonl"
+}

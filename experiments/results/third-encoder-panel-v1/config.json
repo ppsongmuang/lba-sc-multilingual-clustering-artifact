@@ -1,0 +1,28 @@
+{
+  "status": "post-lock third-encoder family sensitivity",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "budget": 400,
+  "population": 20,
+  "task_ids": [
+    "confirmatory-t3-l2-balanced-d3027",
+    "confirmatory-t3-l8-longtail-d3028",
+    "confirmatory-t5-l4-balanced-d3027",
+    "confirmatory-t5-l8-longtail-d3028",
+    "confirmatory-t7-l2-longtail-d3027",
+    "confirmatory-t7-l8-longtail-d3028"
+  ],
+  "encoders": [
+    "intfloat/multilingual-e5-small",
+    "sentence-transformers/LaBSE"
+  ],
+  "configurations": [
+    "labse_primary_e5_graph",
+    "e5_primary_labse_graph"
+  ]
+}

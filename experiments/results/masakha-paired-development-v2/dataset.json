@@ -1,0 +1,19 @@
+{
+  "source": "mteb/masakhanews",
+  "split": "test",
+  "rows": 150,
+  "languages": [
+    "hau",
+    "som",
+    "swa"
+  ],
+  "topics": [
+    "politics",
+    "health",
+    "sports",
+    "technology",
+    "business"
+  ],
+  "exact_content_disjoint": true,
+  "text_sha256": "0566ec771788c90cf0f677c6bed8557ea1568f693ed6bd28c71f1df39b30bbdd"
+}

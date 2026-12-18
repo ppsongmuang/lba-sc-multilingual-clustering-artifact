@@ -1,0 +1,7 @@
+omitted_factor,omitted_level,retained_tasks,median_v_measure_benefit_vs_centered,wins,ties,losses
+topic_count,3,24,0.16656115988653203,22,0,2
+topic_count,5,24,0.0804157441609015,20,0,4
+topic_count,7,24,0.0804157441609015,20,0,4
+language_count,2,24,0.1346568579577657,22,0,2
+language_count,4,24,0.08029162163604212,19,0,5
+language_count,8,24,0.1309472232675706,21,0,3

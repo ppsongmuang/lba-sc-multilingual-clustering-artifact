@@ -1,0 +1,12 @@
+{
+  "rows": 336,
+  "languages": [
+    "eng_Latn",
+    "tha_Thai",
+    "ind_Latn",
+    "vie_Latn"
+  ],
+  "topics": 7,
+  "disjoint_source_ids": true,
+  "text_sha256": "bee4aabc1d3a5935528d379ced39032a4d543c69a3c9175de02eda2e26c92cee"
+}

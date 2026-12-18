@@ -1,0 +1,3 @@
+task_id,method,seed,silhouette,runtime_seconds,v_measure,ari,language_nmi,selected_k,k_error,fragmentation,stability_ari
+confirmatory-t7-l4-balanced-d3028,agglomerative_cosine_silhouette,0,0.20252425968647003,2.0863765000831336,0.007568422749086792,-1.1715109475205469e-05,0.005825000166076517,2,5,1.2857142857142858,
+confirmatory-t7-l4-balanced-d3028,hdbscan_internal_selection,0,-1.0,1.158152100048028,0.0,0.0,0.0,1,6,1.0,

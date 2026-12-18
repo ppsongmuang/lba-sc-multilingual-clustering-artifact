@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "LBA-SC: language-bias-aware signed-consensus multilingual document clustering — code and result data"
+type: software
+authors:
+  - family-names: Songmuang
+    given-names: Pokpong
+    orcid: "https://orcid.org/0000-0002-4831-686X"
+    affiliation: Thammasat University
+repository-code: "https://github.com/ppsongmuang/lba-sc-multilingual-clustering-artifact"
+license: MIT
+date-released: 2026-12-19
+keywords:
+  - multilingual document clustering
+  - automatic number of clusters
+  - signed consensus
+  - Bees algorithm

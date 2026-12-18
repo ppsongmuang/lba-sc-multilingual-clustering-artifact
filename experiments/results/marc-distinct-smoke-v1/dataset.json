@@ -1,0 +1,20 @@
+{
+  "source": "goosmanlei/amazon_reviews_multi",
+  "split": "validation",
+  "rows": 150,
+  "languages": [
+    "en",
+    "de",
+    "es"
+  ],
+  "categories": [
+    "book",
+    "automotive",
+    "beauty",
+    "electronics",
+    "pet_products"
+  ],
+  "product_disjoint": true,
+  "reviewer_disjoint": true,
+  "text_sha256": "d54b8f56f2cd209c133da1d039abbee94aa136deed24d5ef51f58784ecc0313b"
+}

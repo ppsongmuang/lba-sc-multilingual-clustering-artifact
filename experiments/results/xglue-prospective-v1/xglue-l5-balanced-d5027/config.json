@@ -1,0 +1,39 @@
+{
+  "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ru"
+  ],
+  "language_counts": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "data_seed": 5027,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "k_min": 2,
+  "k_max": 28,
+  "population": 20,
+  "budget": 400,
+  "perturbations": 3,
+  "anchor_r": 5,
+  "anchor_threshold": 0.25,
+  "anchor_max_degree": 10,
+  "anchor_pair_quota": 60,
+  "repulsion_r": 20,
+  "batch_size": 24,
+  "primary_model": "intfloat/multilingual-e5-small",
+  "secondary_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "output": "C:\\Users\\ppson\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\New project\\icci_sasba_latex\\experiments\\results\\xglue-prospective-v1\\xglue-l5-balanced-d5027",
+  "protocol": "C:\\Users\\ppson\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\New project\\icci_sasba_latex\\experiments\\protocols\\xglue-prospective-v1.json"
+}

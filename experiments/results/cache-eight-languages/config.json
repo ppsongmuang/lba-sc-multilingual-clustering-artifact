@@ -1,0 +1,38 @@
+{
+  "languages": [
+    "tha_Thai",
+    "vie_Latn",
+    "ind_Latn",
+    "arb_Arab",
+    "swh_Latn",
+    "jpn_Jpan",
+    "tur_Latn",
+    "rus_Cyrl"
+  ],
+  "topics": [
+    0,
+    2,
+    3
+  ],
+  "per_topic_language": 2,
+  "language_counts": null,
+  "data_seed": 2027,
+  "seeds": [
+    0
+  ],
+  "k_min": 2,
+  "k_max": 28,
+  "population": 20,
+  "budget": 20,
+  "perturbations": 3,
+  "anchor_r": 5,
+  "anchor_threshold": 0.25,
+  "anchor_max_degree": 10,
+  "anchor_pair_quota": 60,
+  "repulsion_r": 20,
+  "batch_size": 24,
+  "skip_retired_medoid": true,
+  "primary_model": "intfloat/multilingual-e5-small",
+  "secondary_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "output": "C:\\Users\\ppson\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\New project\\icci_sasba_latex\\experiments\\results\\cache-eight-languages"
+}

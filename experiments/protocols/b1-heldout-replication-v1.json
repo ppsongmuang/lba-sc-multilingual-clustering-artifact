@@ -1,0 +1,33 @@
+{
+  "protocol_id": "b1-heldout-replication-v1",
+  "locked_at_utc": "2026-12-18T18:30:00Z",
+  "status": "Pre-registered before any task of this suite was sampled, embedded or run. The locked method configuration of LOCKED_PROTOCOL.md is used unchanged.",
+  "motivation": "REVISION_GAP_ANALYSIS.md item 1: the confirmatory SIB-200 suite contains Thai in all 36 tasks (and Indonesian/Vietnamese in some) although these languages were used during development. This replication uses no language that ever entered development.",
+  "excluded_languages": ["eng_Latn", "fra_Latn", "deu_Latn", "spa_Latn", "tha_Thai", "ind_Latn", "vie_Latn"],
+  "language_pools": {
+    "l2": ["hin_Deva", "kor_Hang"],
+    "l4": ["hin_Deva", "kor_Hang", "amh_Ethi", "arb_Arab"],
+    "l8": ["hin_Deva", "kor_Hang", "amh_Ethi", "arb_Arab", "jpn_Jpan", "swh_Latn", "tur_Latn", "rus_Cyrl"]
+  },
+  "language_note": "Hindi, Korean and Amharic were never used in any SIB-200 run; Arabic, Japanese, Swahili, Turkish and Russian occurred only in the confirmatory suite, never in development. Amharic occurred in the MasakhaNEWS transfer suite (different corpus).",
+  "design": {
+    "factors": "3/5/7 topics (topic sets t3=[0,2,3], t5=[0..4], t7=[0..6]) x 2/4/8 languages x balanced/long-tailed prevalence x two new data seeds (7027, 7028) = 36 tasks; identical count templates to the confirmatory suite (balanced 12 per cell, 10 per cell for t7-l8-balanced; long-tailed 20/6, 24/12/6/3, 28/18/12/8/6/4/3/2).",
+    "search_seeds": [0, 1, 2, 3, 4],
+    "objective_evaluation_budget": 400,
+    "population": 20,
+    "selection_rule": "locked plateau, tau 0.02, z 1.645",
+    "runner": "python src/run_sib_suite.py --phase replication --seeds 0 1 2 3 4 --budget 400 --population 20 --jobs 2 --output results/sib-replication-b1-v1",
+    "task_manifest": "experiments/protocol/sib-replication/task-manifest.json"
+  },
+  "hypotheses": {
+    "H1_primary": "LBA-SC (lba_sba_prototype_bees) has higher topic V-measure than centered-embedding silhouette K-means: median task-level paired difference > 0 with the 95% hierarchical bootstrap interval (resample 18 factorial cells, then the two data-seed tasks within each cell; 20,000 draws, rng 20261029) excluding 0.",
+    "H2": "LBA-SC has lower absolute K error than centered silhouette K-means (same inference).",
+    "secondary": "Paired comparisons against signed-consensus K-means and the matched evolutionary search (10,000-draw task bootstrap, Wilcoxon signed-rank, Holm within metric), ARI, language NMI, conditional within-topic language NMI, abstentions."
+  },
+  "aggregation": "Median over five search seeds within a task; tasks are the inferential units; abstained tasks are counted and reported, not imputed.",
+  "analysis_commitment": {
+    "no_test_tuning": true,
+    "negative_results_retained": true,
+    "changes_after_lock": "Only software-defect or feasibility corrections that do not depend on observed comparative outcomes; each is logged in experiments/protocols/b1-heldout-replication-v1-deviations.jsonl."
+  }
+}

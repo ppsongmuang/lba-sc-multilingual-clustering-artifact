@@ -1,0 +1,16 @@
+{
+  "source": "mteb/masakhanews",
+  "split": "test",
+  "rows": 6,
+  "languages": [
+    "pcm",
+    "sna"
+  ],
+  "topics": [
+    "sports",
+    "politics",
+    "health"
+  ],
+  "exact_content_disjoint": true,
+  "text_sha256": "2eab1027ba41dd84d02b0efb6f78784c7746337a3c204754b0d297988bc702c3"
+}

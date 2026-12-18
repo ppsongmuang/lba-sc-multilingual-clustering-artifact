@@ -1,0 +1,5 @@
+method,tasks,median_within_topic_language_nmi,median_lba_minus_method,lba_lower_wins,ties,lba_higher_losses
+lba_sba_prototype_bees,36,0.06364244785675251,0.0,0,36,0
+centered_embedding_kmeans_silhouette,36,0.04866823123537804,0.009980639630414997,12,0,24
+signed_consensus_kmeans,36,0.058797870413243095,0.0023552002131349004,13,1,22
+matched_evolutionary,36,0.06225666993330419,-2.1160579924583284e-05,18,0,18

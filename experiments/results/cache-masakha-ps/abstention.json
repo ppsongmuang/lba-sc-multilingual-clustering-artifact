@@ -1,0 +1,13 @@
+{
+  "reason": "insufficient_signed_graph",
+  "rule": "both signs require max(10, ceil(0.05*N)) edges and 10% vertex coverage",
+  "anchor_count": 6,
+  "anchor_precision": 0.5,
+  "attraction_coverage": 1.0,
+  "repulsion_count": 9,
+  "repulsion_precision": 0.6666666666666666,
+  "repulsion_coverage": 1.0,
+  "anchor_coverage": 1.0,
+  "minimum_edge_count": 10,
+  "graph_sufficient": false
+}

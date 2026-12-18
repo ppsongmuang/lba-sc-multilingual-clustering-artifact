@@ -1,0 +1,75 @@
+{
+  "positive_edges": [
+    [
+      1,
+      5
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      0,
+      5
+    ]
+  ],
+  "negative_edges": [
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "anchor_count": 6,
+  "anchor_precision": 0.5,
+  "attraction_coverage": 1.0,
+  "repulsion_count": 9,
+  "repulsion_precision": 0.6666666666666666,
+  "repulsion_coverage": 1.0,
+  "anchor_coverage": 1.0,
+  "minimum_edge_count": 10,
+  "graph_sufficient": false
+}

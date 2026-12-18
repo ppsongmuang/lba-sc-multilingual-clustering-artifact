@@ -1,0 +1,152 @@
+[
+  {
+    "task_id": "masakha-alr-t3-d4027",
+    "languages": [
+      "amh",
+      "lin",
+      "run"
+    ],
+    "topic_count": 3,
+    "per_topic_language": 8,
+    "data_seed": 4027
+  },
+  {
+    "task_id": "masakha-alr-t3-d4028",
+    "languages": [
+      "amh",
+      "lin",
+      "run"
+    ],
+    "topic_count": 3,
+    "per_topic_language": 8,
+    "data_seed": 4028
+  },
+  {
+    "task_id": "masakha-alr-t4-d4027",
+    "languages": [
+      "amh",
+      "lin",
+      "run"
+    ],
+    "topic_count": 4,
+    "per_topic_language": 8,
+    "data_seed": 4027
+  },
+  {
+    "task_id": "masakha-alr-t4-d4028",
+    "languages": [
+      "amh",
+      "lin",
+      "run"
+    ],
+    "topic_count": 4,
+    "per_topic_language": 8,
+    "data_seed": 4028
+  },
+  {
+    "task_id": "masakha-ps-t3-d4027",
+    "languages": [
+      "pcm",
+      "sna"
+    ],
+    "topic_count": 3,
+    "per_topic_language": 8,
+    "data_seed": 4027
+  },
+  {
+    "task_id": "masakha-ps-t3-d4028",
+    "languages": [
+      "pcm",
+      "sna"
+    ],
+    "topic_count": 3,
+    "per_topic_language": 8,
+    "data_seed": 4028
+  },
+  {
+    "task_id": "masakha-ps-t4-d4027",
+    "languages": [
+      "pcm",
+      "sna"
+    ],
+    "topic_count": 4,
+    "per_topic_language": 8,
+    "data_seed": 4027
+  },
+  {
+    "task_id": "masakha-ps-t4-d4028",
+    "languages": [
+      "pcm",
+      "sna"
+    ],
+    "topic_count": 4,
+    "per_topic_language": 8,
+    "data_seed": 4028
+  },
+  {
+    "task_id": "masakha-iol-t3-d4027",
+    "languages": [
+      "ibo",
+      "orm",
+      "lug"
+    ],
+    "topic_count": 3,
+    "per_topic_language": 8,
+    "data_seed": 4027
+  },
+  {
+    "task_id": "masakha-iol-t3-d4028",
+    "languages": [
+      "ibo",
+      "orm",
+      "lug"
+    ],
+    "topic_count": 3,
+    "per_topic_language": 8,
+    "data_seed": 4028
+  },
+  {
+    "task_id": "masakha-ytx-t3-d4027",
+    "languages": [
+      "yor",
+      "tir",
+      "xho"
+    ],
+    "topic_count": 3,
+    "per_topic_language": 8,
+    "data_seed": 4027
+  },
+  {
+    "task_id": "masakha-ytx-t3-d4028",
+    "languages": [
+      "yor",
+      "tir",
+      "xho"
+    ],
+    "topic_count": 3,
+    "per_topic_language": 8,
+    "data_seed": 4028
+  },
+  {
+    "task_id": "masakha-ytx-t4-d4027",
+    "languages": [
+      "yor",
+      "tir",
+      "xho"
+    ],
+    "topic_count": 4,
+    "per_topic_language": 8,
+    "data_seed": 4027
+  },
+  {
+    "task_id": "masakha-ytx-t4-d4028",
+    "languages": [
+      "yor",
+      "tir",
+      "xho"
+    ],
+    "topic_count": 4,
+    "per_topic_language": 8,
+    "data_seed": 4028
+  }
+]

@@ -1,0 +1,7 @@
+metric,target,comparator,tasks,factorial_cells,median_benefit,hierarchical_ci95_low,hierarchical_ci95_high,bootstrap_replicates,rng_seed
+v_measure,lba_sba_prototype_bees,centered_embedding_kmeans_silhouette,36,18,0.12549678823921892,0.03661582902574714,0.17504502366804836,20000,20261029
+k_error,lba_sba_prototype_bees,centered_embedding_kmeans_silhouette,36,18,1.0,0.0,2.0,20000,20261029
+v_measure,lba_sba_prototype_bees,signed_consensus_kmeans,36,18,0.023477661037966058,0.01245547498432481,0.043009984549486485,20000,20261029
+k_error,lba_sba_prototype_bees,signed_consensus_kmeans,36,18,0.0,0.0,0.0,20000,20261029
+v_measure,lba_sba_prototype_bees,matched_evolutionary,36,18,0.014053519477787935,-0.00199271323229655,0.040703387699836946,20000,20261029
+k_error,lba_sba_prototype_bees,matched_evolutionary,36,18,0.0,0.0,0.0,20000,20261029

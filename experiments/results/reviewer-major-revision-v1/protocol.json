@@ -1,0 +1,17 @@
+{
+  "status": "post-lock reviewer-requested analysis; confirmatory outcomes unchanged",
+  "source": "C:\\Users\\ppson\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\New project\\icci_sasba_latex\\experiments\\results\\sib-confirmatory-journal-v1",
+  "outputs": [
+    "hierarchical-bootstrap.csv",
+    "leave-one-factor-out.csv",
+    "conditional-language-nmi-runs.csv",
+    "conditional-language-nmi-task-medians.csv",
+    "conditional-language-nmi-summary.csv"
+  ],
+  "bootstrap": {
+    "replicates": 20000,
+    "rng_seed": 20261029,
+    "scheme": "resample 18 topic-count x language-count x prevalence cells, then resample two data-seed tasks within each sampled cell"
+  },
+  "conditional_language_metric": "topic-size-weighted arithmetic NMI(predicted cluster, language) computed separately within each gold topic; labels are evaluation-only"
+}

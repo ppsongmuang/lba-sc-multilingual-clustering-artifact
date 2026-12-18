@@ -1,0 +1,15 @@
+task_id,languages,topic_count,per_topic_language,data_seed,status,reason,rule,anchor_count,anchor_precision,attraction_coverage,repulsion_count,repulsion_precision,repulsion_coverage,anchor_coverage,minimum_edge_count,graph_sufficient
+masakha-alr-t3-d4027,"amh,lin,run",3,8,4027,completed,,,,,,,,,,,
+masakha-alr-t3-d4028,"amh,lin,run",3,8,4028,abstained,insufficient_signed_graph,"both signs require max(10, ceil(0.05*N)) edges and 10% vertex coverage",9.0,0.8888888888888888,0.1527777777777778,135.0,0.9481481481481482,0.7916666666666666,0.8194444444444444,10.0,False
+masakha-alr-t4-d4027,"amh,lin,run",4,8,4027,completed,,,,,,,,,,,
+masakha-alr-t4-d4028,"amh,lin,run",4,8,4028,completed,,,,,,,,,,,
+masakha-ps-t3-d4027,"pcm,sna",3,8,4027,completed,,,,,,,,,,,
+masakha-ps-t3-d4028,"pcm,sna",3,8,4028,completed,,,,,,,,,,,
+masakha-ps-t4-d4027,"pcm,sna",4,8,4027,completed,,,,,,,,,,,
+masakha-ps-t4-d4028,"pcm,sna",4,8,4028,abstained,insufficient_signed_graph,"both signs require max(10, ceil(0.05*N)) edges and 10% vertex coverage",9.0,0.8888888888888888,0.203125,60.0,0.95,0.625,0.71875,10.0,False
+masakha-iol-t3-d4027,"ibo,orm,lug",3,8,4027,completed,,,,,,,,,,,
+masakha-iol-t3-d4028,"ibo,orm,lug",3,8,4028,abstained,insufficient_signed_graph,"both signs require max(10, ceil(0.05*N)) edges and 10% vertex coverage",6.0,0.8333333333333334,0.1527777777777778,121.0,0.8512396694214877,0.7222222222222222,0.8055555555555556,10.0,False
+masakha-ytx-t3-d4027,"yor,tir,xho",3,8,4027,abstained,insufficient_signed_graph,"both signs require max(10, ceil(0.05*N)) edges and 10% vertex coverage",0.0,,0.0,73.0,0.7808219178082192,0.6944444444444444,0.6944444444444444,10.0,False
+masakha-ytx-t3-d4028,"yor,tir,xho",3,8,4028,abstained,insufficient_signed_graph,"both signs require max(10, ceil(0.05*N)) edges and 10% vertex coverage",2.0,0.5,0.05555555555555555,89.0,0.797752808988764,0.6944444444444444,0.7222222222222222,10.0,False
+masakha-ytx-t4-d4027,"yor,tir,xho",4,8,4027,abstained,insufficient_signed_graph,"both signs require max(10, ceil(0.05*N)) edges and 10% vertex coverage",3.0,0.3333333333333333,0.052083333333333336,70.0,0.9,0.5104166666666666,0.5520833333333334,10.0,False
+masakha-ytx-t4-d4028,"yor,tir,xho",4,8,4028,abstained,insufficient_signed_graph,"both signs require max(10, ceil(0.05*N)) edges and 10% vertex coverage",0.0,,0.0,77.0,0.8831168831168831,0.5104166666666666,0.5104166666666666,10.0,False

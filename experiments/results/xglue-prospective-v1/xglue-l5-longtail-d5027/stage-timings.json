@@ -1,0 +1,11 @@
+{
+  "dataset_load_and_sampling_seconds": 2.652792999986559,
+  "primary_embedding_seconds": 44.7617691999767,
+  "secondary_embedding_seconds": 15.32982199988328,
+  "language_residualization_seconds": 0.011305900057777762,
+  "signed_graph_mining_seconds": 0.08982119988650084,
+  "end_to_end_task_seconds": 294.09196519991383,
+  "rows": 300,
+  "positive_edges": 57,
+  "negative_edges": 95
+}

@@ -1,0 +1,20 @@
+{
+  "source": "goosmanlei/amazon_reviews_multi",
+  "split": "validation",
+  "rows": 150,
+  "languages": [
+    "en",
+    "de",
+    "es"
+  ],
+  "categories": [
+    "home",
+    "wireless",
+    "sports",
+    "toy",
+    "home_improvement"
+  ],
+  "product_disjoint": true,
+  "reviewer_disjoint": true,
+  "text_sha256": "15c1393329e223ac510aa5a75a8164a6570ae53f13f70ff0c78805a409f82880"
+}

@@ -1,0 +1,79 @@
+{
+  "protocol_id": "xglue-nc-prospective-v1",
+  "locked_at_local": "2026-10-29T00:00:00+07:00",
+  "status": "prospectively locked before dataset inspection or result generation",
+  "purpose": "Independent natural-corpus extension for automatic-K multilingual document clustering at K=10",
+  "dataset": {
+    "repository": "microsoft/xglue",
+    "configuration": "nc",
+    "split": "validation",
+    "license_and_provenance": "Use the dataset metadata distributed by Microsoft/Hugging Face; preserve source hashes in each task manifest.",
+    "languages": ["de", "en", "es", "fr", "ru"],
+    "two_language_subset": ["de", "ru"],
+    "topic_count": 10,
+    "exclusion": "No category or language may be removed after results are opened. A task may only abstain under the signed-graph support rule."
+  },
+  "tasks": {
+    "data_seeds": [5027, 5028],
+    "language_sets": {
+      "l2": ["de", "ru"],
+      "l5": ["de", "en", "es", "fr", "ru"]
+    },
+    "prevalence_profiles": {
+      "l2_balanced": [12, 12],
+      "l2_longtail": [18, 6],
+      "l5_balanced": [8, 8, 8, 8, 8],
+      "l5_longtail": [12, 8, 5, 3, 2]
+    },
+    "total_confirmatory_tasks": 8,
+    "search_seeds": [0, 1, 2, 3, 4]
+  },
+  "representation_and_graph": {
+    "primary_model": "intfloat/multilingual-e5-small",
+    "secondary_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "primary_prefix": "query: ",
+    "language_centroid_residualization": true,
+    "anchor_r": 5,
+    "anchor_cosine_threshold": 0.25,
+    "maximum_signed_degree": 10,
+    "per_language_pair_quota": 60,
+    "repulsion_r": 20,
+    "support_rule": "Both signs require at least max(10, ceil(0.05*N)) edges and at least 10% vertex coverage; otherwise the task abstains."
+  },
+  "automatic_k_and_search": {
+    "k_min": 2,
+    "k_max": 28,
+    "population": 20,
+    "objective_evaluation_budget": 400,
+    "perturbations": 3,
+    "winner_rule": "Existing locked knee/plateau rule; no oracle labels enter selection.",
+    "methods": [
+      "centered_embedding_kmeans_silhouette",
+      "signed_consensus_kmeans",
+      "lba_sba_prototype_bees",
+      "matched_evolutionary",
+      "centered_embedding_oracle_k_reference"
+    ]
+  },
+  "outcomes": {
+    "primary": ["V-measure", "absolute K error"],
+    "secondary": ["ARI", "conditional within-topic language NMI", "stability ARI", "runtime"],
+    "timing_stages": [
+      "dataset load and deterministic sampling",
+      "primary embedding",
+      "secondary embedding",
+      "language residualization",
+      "signed graph mining",
+      "each clustering/search method",
+      "end-to-end task time"
+    ],
+    "aggregation": "First take the median over five search seeds within each task, then summarize across the eight fixed tasks.",
+    "uncertainty": "Report task-level paired differences and hierarchical bootstrap intervals without treating search seeds as independent datasets."
+  },
+  "analysis_commitment": {
+    "no_test_tuning": true,
+    "negative_results_retained": true,
+    "abstentions_retained": true,
+    "changes_after_lock": "Only software-defect corrections that do not depend on observed comparative outcomes are allowed; every correction must be logged."
+  }
+}
