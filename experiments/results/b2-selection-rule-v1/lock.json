@@ -1,0 +1,51 @@
+{
+  "reproduction_of_locked_rule": {},
+  "tasks": 24,
+  "protocol": "b2-selection-rule-v1",
+  "dev_selected_rule": "repulsion_test_m2",
+  "dev_selected_repulsion_rule": "repulsion_test_m2",
+  "locked_rule": "plateau_tau0.02_z1.645",
+  "criterion": "median task-median V-measure (0.001 resolution), then median |K error|, then locked rule",
+  "ranking_top5": [
+    {
+      "rule": "repulsion_test_m2",
+      "v_median": 0.4756814126516029,
+      "kerr_median": 1.0,
+      "v_mean": 0.4586762372904349,
+      "kerr_mean": 1.25,
+      "is_locked": false
+    },
+    {
+      "rule": "repulsion_test_m1",
+      "v_median": 0.4756814126516029,
+      "kerr_median": 2.0,
+      "v_mean": 0.4594056636533252,
+      "kerr_mean": 1.9166666666666667,
+      "is_locked": false
+    },
+    {
+      "rule": "repulsion_test_m3",
+      "v_median": 0.47222012524613055,
+      "kerr_median": 1.0,
+      "v_mean": 0.4544660585028333,
+      "kerr_mean": 1.2916666666666667,
+      "is_locked": false
+    },
+    {
+      "rule": "repulsion_test_m5",
+      "v_median": 0.47222012524613055,
+      "kerr_median": 1.0,
+      "v_mean": 0.4523619748031075,
+      "kerr_mean": 1.2916666666666667,
+      "is_locked": false
+    },
+    {
+      "rule": "largest_k_plateau",
+      "v_median": 0.46225068311073986,
+      "kerr_median": 2.0,
+      "v_mean": 0.46257828809558194,
+      "kerr_mean": 2.375,
+      "is_locked": false
+    }
+  ]
+}

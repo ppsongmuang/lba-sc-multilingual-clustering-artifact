@@ -1,0 +1,11 @@
+{
+  "anchor_count": 60,
+  "anchor_precision": 0.65,
+  "attraction_coverage": 0.3541666666666667,
+  "repulsion_count": 60,
+  "repulsion_precision": 0.9833333333333333,
+  "repulsion_coverage": 0.225,
+  "anchor_coverage": 0.5041666666666667,
+  "minimum_edge_count": 12,
+  "graph_sufficient": true
+}

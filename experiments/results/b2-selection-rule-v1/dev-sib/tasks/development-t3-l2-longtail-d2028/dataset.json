@@ -1,0 +1,19 @@
+{
+  "rows": 78,
+  "languages": [
+    "eng_Latn",
+    "fra_Latn"
+  ],
+  "language_counts": [
+    20,
+    6
+  ],
+  "topic_ids": [
+    0,
+    2,
+    3
+  ],
+  "topics": 3,
+  "disjoint_source_ids": true,
+  "text_sha256": "c21867740db2da842bb09eb5a96a3a659f44f36c8f08bb39ed35ba834fe01ada"
+}

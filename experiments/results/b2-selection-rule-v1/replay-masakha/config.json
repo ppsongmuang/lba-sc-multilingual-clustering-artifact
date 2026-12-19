@@ -1,0 +1,43 @@
+{
+  "protocol": "experiments/protocols/b2-selection-rule-v1.json",
+  "source_suite": "results\\masakha-journal-suite-v1",
+  "prepare": null,
+  "task_manifest": "results\\masakha-journal-suite-v1\\task-manifest.json",
+  "tasks": [
+    "masakha-alr-t3-d4027",
+    "masakha-alr-t4-d4027",
+    "masakha-alr-t4-d4028",
+    "masakha-iol-t3-d4027",
+    "masakha-ps-t3-d4027",
+    "masakha-ps-t3-d4028",
+    "masakha-ps-t4-d4027"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "rules": [
+    "plateau_tau0_z1.28",
+    "plateau_tau0_z1.645",
+    "plateau_tau0_z2.33",
+    "plateau_tau0.01_z1.28",
+    "plateau_tau0.01_z1.645",
+    "plateau_tau0.01_z2.33",
+    "plateau_tau0.02_z1.28",
+    "plateau_tau0.02_z1.645",
+    "plateau_tau0.02_z2.33",
+    "plateau_tau0.04_z1.28",
+    "plateau_tau0.04_z1.645",
+    "plateau_tau0.04_z2.33",
+    "largest_k_plateau",
+    "pareto_knee",
+    "repulsion_test_m1",
+    "repulsion_test_m2",
+    "repulsion_test_m3",
+    "repulsion_test_m5"
+  ],
+  "locked_rule": "plateau_tau0.02_z1.645"
+}

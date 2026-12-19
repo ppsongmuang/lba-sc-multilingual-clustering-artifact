@@ -1,0 +1,21 @@
+{
+  "protocol": "experiments/protocols/b3-b6-postlock-v1.json",
+  "suite": "results/xglue-prospective-v1",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tasks": [
+    "xglue-l2-balanced-d5027",
+    "xglue-l2-balanced-d5028",
+    "xglue-l2-longtail-d5027",
+    "xglue-l2-longtail-d5028",
+    "xglue-l5-balanced-d5027",
+    "xglue-l5-balanced-d5028",
+    "xglue-l5-longtail-d5027",
+    "xglue-l5-longtail-d5028"
+  ]
+}

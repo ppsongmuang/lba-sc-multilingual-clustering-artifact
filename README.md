@@ -35,6 +35,12 @@ experiments B1–B6 are pre-registered in `experiments/protocols/b1-*.json`,
 `b2-*.json` and `b3-b6-*.json`; their outputs are added under
 `experiments/results/` as they complete, and are always labelled post-lock.
 
+All six blocks are complete: `sib-replication-b1-v1` (B1), `b2-selection-rule-v1` (B2),
+`b3-autok-baselines-v1` (B3) and `postlock-variants-v1/{B4,B5,B6}`. Paired task-level
+analyses are produced by `experiments/src/analyze_postlock.py`; execution notes (including
+the Linux cloud rerun of B3-B6 with hash-verified datasets) are in
+`experiments/protocols/b3-b6-postlock-v1-deviations.jsonl`.
+
 ## Related work by the author
 
 - P. Songmuang and M. Ueno, "Bees Algorithm for Construction of Multiple Test Forms in E-Testing," *IEEE Trans. Learning Technologies* 4(3):209–221, 2011. doi:10.1109/TLT.2010.29

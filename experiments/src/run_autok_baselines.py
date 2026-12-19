@@ -1,6 +1,6 @@
-"""B3: additional automatic-K baselines on cached centered embeddings.
+﻿"""B3: additional automatic-K baselines on cached centered embeddings.
 
-Protocol: experiments/protocols/b3-autok-baselines-v1.json. Every method sees only
+Protocol: experiments/protocols/b3-b6-postlock-v1.json. Every method sees only
 the language-centroid-residualized primary embedding of a task (the input of the
 locked silhouette baseline) and selects K in [k_min, k_max] without labels.
 """
@@ -159,7 +159,7 @@ def main() -> None:
     per_task.mkdir(parents=True, exist_ok=True)
     task_dirs = completed_tasks(args.suite)
     (args.output / "config.json").write_text(
-        json.dumps({"protocol": "experiments/protocols/b3-autok-baselines-v1.json",
+        json.dumps({"protocol": "experiments/protocols/b3-b6-postlock-v1.json",
                     "suite": str(args.suite), "seeds": args.seeds,
                     "tasks": [p.name for p in task_dirs]}, indent=2),
         encoding="utf-8",

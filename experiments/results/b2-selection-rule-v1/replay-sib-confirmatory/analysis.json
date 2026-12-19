@@ -1,0 +1,13 @@
+{
+  "reproduction_of_locked_rule": {
+    "lba_sc": {
+      "checked": 180,
+      "reproduced": 173
+    },
+    "signed_kmeans": {
+      "checked": 180,
+      "reproduced": 180
+    }
+  },
+  "tasks": 36
+}

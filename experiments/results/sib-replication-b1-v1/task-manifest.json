@@ -1,0 +1,950 @@
+[
+  {
+    "task_id": "replication-t3-l2-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t3-l2-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t3-l2-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t3-l2-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t3-l4-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t3-l4-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t3-l4-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t3-l4-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t3-l8-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t3-l8-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t3-l8-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      28,
+      18,
+      12,
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t3-l8-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      28,
+      18,
+      12,
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t5-l2-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t5-l2-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t5-l2-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t5-l2-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t5-l4-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t5-l4-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t5-l4-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t5-l4-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t5-l8-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t5-l8-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t5-l8-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      28,
+      18,
+      12,
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t5-l8-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      28,
+      18,
+      12,
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t7-l2-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t7-l2-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t7-l2-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t7-l2-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t7-l4-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t7-l4-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t7-l4-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t7-l4-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t7-l8-balanced-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t7-l8-balanced-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "data_seed": 7028
+  },
+  {
+    "task_id": "replication-t7-l8-longtail-d7027",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      28,
+      18,
+      12,
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
+    "data_seed": 7027
+  },
+  {
+    "task_id": "replication-t7-l8-longtail-d7028",
+    "phase": "replication",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "hin_Deva",
+      "kor_Hang",
+      "amh_Ethi",
+      "arb_Arab",
+      "jpn_Jpan",
+      "swh_Latn",
+      "tur_Latn",
+      "rus_Cyrl"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      28,
+      18,
+      12,
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
+    "data_seed": 7028
+  }
+]

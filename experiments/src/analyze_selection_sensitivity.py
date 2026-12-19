@@ -70,6 +70,8 @@ def main() -> None:
     args = parser.parse_args()
 
     runs = pd.read_csv(args.replay / "rule-runs.csv")
+    if "reproduces_locked" not in runs.columns:
+        runs["reproduces_locked"] = np.nan
     medians = task_medians(runs)
     medians.to_csv(args.replay / "rule-task-medians.csv", index=False)
     summary = (

@@ -53,16 +53,22 @@ def hierarchical_interval(
     keys = sorted(cells)
     if len(keys) < 2:
         return (np.nan, np.nan)
+    # Vectorized two-stage resampling (cells, then tasks within each sampled cell).
     rng = np.random.default_rng(seed)
+    sizes = np.array([len(cells[k]) for k in keys])
+    width = int(sizes.max())
+    table = np.full((len(keys), width), np.nan)
+    for row, key in enumerate(keys):
+        table[row, : sizes[row]] = [benefit_by_task[t] for t in cells[key]]
     samples = np.empty(draws)
-    for index in range(draws):
-        picked = rng.integers(0, len(keys), size=len(keys))
-        values = []
-        for cell_index in picked:
-            tasks = cells[keys[int(cell_index)]]
-            chosen = rng.integers(0, len(tasks), size=len(tasks))
-            values.extend(benefit_by_task[tasks[int(t)]] for t in chosen)
-        samples[index] = np.median(values)
+    for start in range(0, draws, 2000):
+        count = min(2000, draws - start)
+        picked = rng.integers(0, len(keys), size=(count, len(keys)))
+        n = sizes[picked][..., None]
+        inner = np.floor(rng.random((count, len(keys), width)) * n).astype(int)
+        values = table[picked[..., None], inner]
+        values[np.arange(width)[None, None, :] >= n] = np.nan
+        samples[start : start + count] = np.nanmedian(values.reshape(count, -1), axis=1)
     return float(np.quantile(samples, 0.025)), float(np.quantile(samples, 0.975))
 
 

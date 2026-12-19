@@ -1,0 +1,50 @@
+{
+  "languages": [
+    "hin_Deva",
+    "kor_Hang",
+    "amh_Ethi",
+    "arb_Arab"
+  ],
+  "topics": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "per_topic_language": 12,
+  "language_counts": [
+    24,
+    12,
+    6,
+    3
+  ],
+  "data_seed": 7027,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "k_min": 2,
+  "k_max": 28,
+  "population": 20,
+  "budget": 400,
+  "perturbations": 3,
+  "anchor_r": 5,
+  "anchor_threshold": 0.25,
+  "anchor_max_degree": 10,
+  "anchor_pair_quota": 60,
+  "repulsion_r": 20,
+  "batch_size": 24,
+  "selection_tolerance": 0.02,
+  "selection_z": 1.645,
+  "prepare_only": false,
+  "skip_retired_medoid": true,
+  "primary_model": "intfloat/multilingual-e5-small",
+  "secondary_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "output": "C:\\Users\\ppson\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\New project\\lba-sc-completeness\\experiments\\results\\sib-replication-b1-v1\\replication-t7-l4-longtail-d7027"
+}

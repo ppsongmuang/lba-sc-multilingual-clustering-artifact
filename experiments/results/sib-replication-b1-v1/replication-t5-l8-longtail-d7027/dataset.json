@@ -1,0 +1,33 @@
+{
+  "rows": 405,
+  "languages": [
+    "hin_Deva",
+    "kor_Hang",
+    "amh_Ethi",
+    "arb_Arab",
+    "jpn_Jpan",
+    "swh_Latn",
+    "tur_Latn",
+    "rus_Cyrl"
+  ],
+  "language_counts": [
+    28,
+    18,
+    12,
+    8,
+    6,
+    4,
+    3,
+    2
+  ],
+  "topic_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "topics": 5,
+  "disjoint_source_ids": true,
+  "text_sha256": "faabb258feb754320fd7cd80b0f22a820ccd920188cb906fc9f5c32f04b0a171"
+}

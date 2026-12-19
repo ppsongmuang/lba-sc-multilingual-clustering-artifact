@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+method & v_measure_mean & v_measure_sd & ari_mean & language_nmi_mean & selected_k_median & k_error_mean & fragmentation_mean & stability_mean & runtime_mean_seconds \\
+\midrule
+centered_embedding_kmeans_silhouette & 0.198 & 0.011 & 0.115 & 0.001 & 2.000 & 5.000 & 2.000 & NaN & 2.175 \\
+centered_embedding_oracle_k & 0.415 & 0.039 & 0.287 & 0.008 & 7.000 & 0.000 & 4.543 & NaN & 0.160 \\
+embedding_kmeans_silhouette & 0.000 & 0.000 & -0.010 & 1.000 & 2.000 & 5.000 & 2.000 & NaN & 2.138 \\
+lba_sba_prototype_bees & 0.323 & 0.106 & 0.186 & 0.013 & 4.000 & 5.000 & 3.371 & 0.996 & 6.466 \\
+matched_evolutionary & 0.256 & 0.058 & 0.153 & 0.006 & 3.000 & 3.400 & 2.657 & 0.989 & 6.962 \\
+same_anchor_component_kmeans & 0.209 & 0.011 & 0.112 & 0.002 & 2.000 & 5.000 & 1.971 & NaN & 1.827 \\
+signed_consensus_kmeans & 0.256 & 0.055 & 0.169 & 0.001 & 3.000 & 4.400 & 2.486 & NaN & 4.339 \\
+tfidf_kmeans_silhouette & 0.201 & 0.022 & 0.016 & 0.375 & 19.000 & 12.200 & 11.400 & NaN & 2.373 \\
+\bottomrule
+\end{tabular}

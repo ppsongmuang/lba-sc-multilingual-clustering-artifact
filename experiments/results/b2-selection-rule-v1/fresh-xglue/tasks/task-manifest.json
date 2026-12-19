@@ -1,0 +1,146 @@
+[
+  {
+    "task_id": "xglue-l2-balanced-d6027",
+    "profile": "l2-balanced",
+    "languages": [
+      "de",
+      "ru"
+    ],
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 6027,
+    "topic_count": 10,
+    "prevalence": "balanced"
+  },
+  {
+    "task_id": "xglue-l2-balanced-d6028",
+    "profile": "l2-balanced",
+    "languages": [
+      "de",
+      "ru"
+    ],
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 6028,
+    "topic_count": 10,
+    "prevalence": "balanced"
+  },
+  {
+    "task_id": "xglue-l2-longtail-d6027",
+    "profile": "l2-longtail",
+    "languages": [
+      "de",
+      "ru"
+    ],
+    "language_counts": [
+      18,
+      6
+    ],
+    "data_seed": 6027,
+    "topic_count": 10,
+    "prevalence": "longtail"
+  },
+  {
+    "task_id": "xglue-l2-longtail-d6028",
+    "profile": "l2-longtail",
+    "languages": [
+      "de",
+      "ru"
+    ],
+    "language_counts": [
+      18,
+      6
+    ],
+    "data_seed": 6028,
+    "topic_count": 10,
+    "prevalence": "longtail"
+  },
+  {
+    "task_id": "xglue-l5-balanced-d6027",
+    "profile": "l5-balanced",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ru"
+    ],
+    "language_counts": [
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "data_seed": 6027,
+    "topic_count": 10,
+    "prevalence": "balanced"
+  },
+  {
+    "task_id": "xglue-l5-balanced-d6028",
+    "profile": "l5-balanced",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ru"
+    ],
+    "language_counts": [
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "data_seed": 6028,
+    "topic_count": 10,
+    "prevalence": "balanced"
+  },
+  {
+    "task_id": "xglue-l5-longtail-d6027",
+    "profile": "l5-longtail",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ru"
+    ],
+    "language_counts": [
+      12,
+      8,
+      5,
+      3,
+      2
+    ],
+    "data_seed": 6027,
+    "topic_count": 10,
+    "prevalence": "longtail"
+  },
+  {
+    "task_id": "xglue-l5-longtail-d6028",
+    "profile": "l5-longtail",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ru"
+    ],
+    "language_counts": [
+      12,
+      8,
+      5,
+      3,
+      2
+    ],
+    "data_seed": 6028,
+    "topic_count": 10,
+    "prevalence": "longtail"
+  }
+]

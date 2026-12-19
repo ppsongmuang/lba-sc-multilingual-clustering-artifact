@@ -1,0 +1,554 @@
+[
+  {
+    "task_id": "development-t3-l2-balanced-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t3-l2-balanced-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t3-l2-longtail-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t3-l2-longtail-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t3-l4-balanced-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t3-l4-balanced-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t3-l4-longtail-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t3-l4-longtail-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      2,
+      3
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t5-l2-balanced-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t5-l2-balanced-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t5-l2-longtail-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t5-l2-longtail-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t5-l4-balanced-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t5-l4-balanced-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t5-l4-longtail-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t5-l4-longtail-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t7-l2-balanced-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t7-l2-balanced-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t7-l2-longtail-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t7-l2-longtail-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      20,
+      6
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t7-l4-balanced-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t7-l4-balanced-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "balanced",
+    "language_counts": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "data_seed": 2028
+  },
+  {
+    "task_id": "development-t7-l4-longtail-d2027",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 2027
+  },
+  {
+    "task_id": "development-t7-l4-longtail-d2028",
+    "phase": "development",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "languages": [
+      "eng_Latn",
+      "fra_Latn",
+      "deu_Latn",
+      "spa_Latn"
+    ],
+    "prevalence": "longtail",
+    "language_counts": [
+      24,
+      12,
+      6,
+      3
+    ],
+    "data_seed": 2028
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "protocol": "experiments/protocols/b3-b6-postlock-v1.json",
+  "suite": "results/masakha-journal-suite-v1",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tasks": [
+    "masakha-alr-t3-d4027",
+    "masakha-alr-t4-d4027",
+    "masakha-alr-t4-d4028",
+    "masakha-iol-t3-d4027",
+    "masakha-ps-t3-d4027",
+    "masakha-ps-t3-d4028",
+    "masakha-ps-t4-d4027"
+  ]
+}

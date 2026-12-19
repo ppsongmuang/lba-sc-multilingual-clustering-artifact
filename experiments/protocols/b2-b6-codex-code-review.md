@@ -1,0 +1,9 @@
+- `experiments/protocols/b2-selection-rule-v1.json:1` - no issues.
+- `experiments/protocols/b3-b6-postlock-v1.json:1` - no issues.
+- `experiments/src/selection_rules.py:69-81` - knee falls back to plateau for fewer than three K values or flat loss, violating “ties to smaller K” and within-K signed/silhouette tie-break - select the smallest tied K and call `best_candidate`.
+- `experiments/src/run_autok_baselines.py:3,161-164` - records a different protocol (`b3-autok-baselines-v1.json`) - reference `b3-b6-postlock-v1.json`.
+- `experiments/src/run_autok_baselines.py:29,95` - silently truncates the promised `[k_min,k_max]` range at `n-1` - validate the range and report failure/deviation instead of changing it.
+- `experiments/src/run_autok_baselines.py:62-65` - when no Gap inequality holds, chooses global argmax Gap, an uncommitted rule - use a specified fallback such as `k_max`, or abstain/log deviation.
+- `experiments/src/run_postlock_variants.py:74-75` - `5 * model.n_iter_` assumes every K-means initialization took the winning run’s iteration count - count each initialization’s actual iterations.
+- `experiments/src/run_postlock_variants.py:54-70,83-84` - Lloyd-budget checks occur only after whole refinements/K-means fits, so matched runs can exceed `L` - check remaining budget before each Lloyd iteration and initialization.
+- `experiments/src/run_experiment.py:891-920` - population 40 does not guarantee 22 recruits plus 18 scouts when the archive has fewer than six parents; scouts exceed 18 - explicitly schedule six parent slots, 22 recruits, and 18 scouts per full generation.

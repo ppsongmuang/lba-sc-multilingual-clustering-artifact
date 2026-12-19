@@ -1,0 +1,7 @@
+comparator,metric,hier_lo,hier_hi
+centered_embedding_kmeans_silhouette,v_measure,0.023643525082781447,0.13841993019506715
+centered_embedding_kmeans_silhouette,k_error,0.0,1.0
+signed_consensus_kmeans,v_measure,-0.007394372829507279,0.040978981313408325
+signed_consensus_kmeans,k_error,0.0,0.0
+matched_evolutionary,v_measure,-0.010259635031206416,0.00812567473798731
+matched_evolutionary,k_error,0.0,0.0
